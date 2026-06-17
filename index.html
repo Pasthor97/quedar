@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una pregunta importante</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="pantalla-bienvenida">
+
+        <h1>❤️ Hola ❤️</h1>
+    
+        <p>
+            Como sé que llevas unos días reguleros
+        </p>
+    
+        <p>
+            He preparado algo especial para ti
+        </p>
+    
+        <p>
+            No es gran cosa, pero está hecho con detalle y cariño
+        </p>
+    
+        <button id="btn-empezar">
+            Empezar ❤️
+        </button>
+    
+    </section>
+
+    <main class="container oculta" id="pantalla-inicial">
+
+        <h1>¿Quieres tener una cita conmigo?</h1>
+
+        <div class="buttons">
+
+            <button id="btn-si" type="button">
+                Sí
+            </button>
+
+            <button id="btn-no" type="button">
+                No
+            </button>
+
+        </div>
+
+        <!-- Aquí guardaremos la respuesta para enviarla luego -->
+        <input type="hidden" id="respuesta" value="">
+
+    </main>
+    <section id="pantalla-planes" class="oculta">
+
+        <h1>❤️ ¡Sabía que dirías que sí!</h1>
+    
+        <h2>Puedes elegir varias opciones ❤️</h2>
+    
+        <div class="opciones">
+
+            <button class="plan" data-plan="Cena">
+                🍝 Cena
+            </button>
+        
+            <button class="plan" data-plan="Cine">
+                🎬 Cine
+            </button>
+        
+            <button class="plan" data-plan="Paseo por la playa">
+                🌊 Paseo por la playa
+            </button>
+        
+            <button class="plan" data-plan="Bolos">
+                🎳 Bolos
+            </button>
+        
+            <button class="plan" data-plan="Vuelta en moto">
+                🏍️ Vuelta en moto
+            </button>
+        
+            <button class="plan" data-plan="Ver el amanecer/atardecer">
+                🌅 Ver el amanecer/atardecer
+            </button>
+        
+            <button class="plan" data-plan="Helado y paseo">
+                🍦 Helado y paseo
+            </button>
+        
+            <button class="plan" data-plan="Cerveza y charla">
+                🍺 Cerveza y charla
+            </button>
+        
+            <button class="plan" data-plan="Grabar TikToks">
+                📱 Grabar TikToks
+            </button>
+        
+        </div>
+        <div class="contenedor-continuar">
+            <button id="btn-continuar" class="oculta">
+                Continuar ❤️
+            </button>
+        </div>
+    
+    </section>
+
+    <section id="pantalla-fecha" class="oculta">
+
+        <h1>📅 ¿Cuándo te viene mejor?</h1>
+    
+        <div class="formulario-fecha">
+    
+            <label for="fecha">
+                Fecha
+            </label>
+    
+            <input
+                type="date"
+                id="fecha"
+            >
+    
+            <label for="hora">
+                Hora
+            </label>
+    
+            <input
+                type="time"
+                id="hora"
+            >
+    
+        </div>
+    
+        <button id="btn-fecha">
+            Continuar ❤️
+        </button>
+    
+    </section>
+
+    <section id="pantalla-comentarios" class="oculta">
+
+        <h1>💬 ¿Quieres añadir algo más?</h1>
+    
+        <p>
+            ¿Alguna sugerencia o idea? 😜
+        </p>
+    
+        <textarea
+            id="comentarios"
+            rows="6"
+            placeholder="Escribe aquí lo que quieras..."
+        ></textarea>
+    
+        <button id="btn-enviar">
+            Enviar ❤️
+        </button>
+    
+    </section>
+
+    <section id="pantalla-final" class="oculta">
+
+        <h1>❤️ Solicitud enviada ❤️</h1>
+    
+        <p>
+            He recibido tu propuesta de cita.
+        </p>
+    
+        <div id="resumen-cita"></div>
+    
+        <h2>
+            Ahora toca esperar al único motero que resuelve 😎🏍️
+        </h2>
+    
+    </section>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
